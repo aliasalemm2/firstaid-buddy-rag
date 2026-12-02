@@ -1,0 +1,1169 @@
+﻿id,question,category,answer_without_rag,answer_with_rag,sources,top_score,relevance_no_rag (1-5),correctness_no_rag (1-5),relevance_rag (1-5),correctness_rag (1-5),notes
+1,How do I treat a minor burn at home?,in-scope,"**Treating a Minor Burn at Home (First Aid)**  
+*(For superficial burns that affect only the outer layer of skin – first‑degree or small second‑degree burns covering less than 10 % of the body.)*
+
+---
+
+## 1. Stop the Burning Process  
+1. **Remove the source** – take off any clothing or jewelry that’s on the burned area.  
+2. **Cool the burn** – immediately run cool (not cold) running water over the burn for **10–15 minutes**.  
+   *If running water isn’t available, use a cool, wet compress.*  
+   *Avoid ice or very cold packs – they can damage the skin further.*
+
+---
+
+## 2. Clean the Area  
+1. Gently pat the burn dry with a clean, soft cloth or sterile gauze.  
+2. If the skin is still wet, you can lightly dab it with a mild soap solution, but avoid scrubbing.
+
+---
+
+## 3. Protect the Burn  
+1. **Cover loosely** with a sterile, non‑adhesive dressing (e.g., Tegaderm, non‑stick gauze).  
+2. If you don’t have a sterile dressing, a clean, dry cloth or a piece of gauze works.  
+3. Do **not** apply butter, toothpaste, or any home remedies that can trap heat or cause infection.
+
+---
+
+## 4. Manage Pain & Swelling  
+1. **Pain relief** – take an over‑the‑counter pain reliever such as ibuprofen (Advil, Motrin) or acetaminophen (Tylenol) as directed on the label.  
+2. **Elevation** – if the burn is on a limb, keep it elevated to reduce swelling.
+
+---
+
+## 5. Watch for Signs of Infection or Complications  
+- **Redness, warmth, swelling, pus, or a foul odor** that worsens after a few days.  
+- **Increasing pain** or fever.  
+- **Blistering that breaks open** (if it does, clean gently and cover).  
+
+If any of these occur, or if the burn is larger than a 2 × 2 inch area, involves the face, hands, feet, genitals, or a major joint, **seek medical attention** promptly.
+
+---
+
+## 6. When to Seek Professional Care  
+- Burn covers more than 10 % of the body.  
+- Burn is deep (second‑degree with blistering or third‑degree).  
+- Burn is on the face, hands, feet, genitals, or over a major joint.  
+- You notice signs of infection or the burn does not improve after 48–72 hours.  
+- The person is a child, elderly, or has a weakened immune system.
+
+---
+
+## 7. Follow‑Up Care  
+- **Keep the dressing clean** and change it daily or if it becomes wet or dirty.  
+- **Avoid tight clothing** over the burn.  
+- **Hydrate** and maintain a balanced diet to support healing.  
+- **Avoid sun exposure**; once the skin starts to peel, protect it with a broad‑spectrum sunscreen (SPF 30+) and wear loose clothing.
+
+---
+
+### Quick Reference Checklist
+
+| Step | Action |
+|------|--------|
+| 1 | Remove source & cool with running water 10–15 min |
+| 2 | Gently clean with mild soap if needed |
+| 3 | Cover with sterile, non‑stick dressing |
+| 4 | Take OTC pain reliever (ibuprofen/acetaminophen) |
+| 5 | Elevate limb, monitor for infection |
+| 6 | Seek medical care if large, deep, or worsening |
+
+---
+
+**Remember:**  
+- **Never** use ice or very cold substances on a burn.  
+- **Never** apply home remedies like butter, toothpaste, or ointments that aren’t medically approved.  
+- **Always** keep the burn area clean and protected until it heals.
+
+If you have any doubts or the burn looks serious, call your local emergency number or visit the nearest urgent care clinic. Stay safe and take care of yourself!","**Treating a minor burn at home**
+
+1. **Cool the burn**  
+   - Run cool (not cold) water over the burned area for about 10 minutes.  
+   - If the burn is on the face, use a cool, wet cloth.  
+   - For a mouth burn from hot food or liquid, hold a piece of ice in the mouth for a few minutes.
+
+2. **Remove tight items**  
+   - Gently take off rings, bracelets, belts, or any tight clothing around the burned area **before** swelling starts.  
+   - Do **not** pull off clothing that is stuck to the skin.
+
+3. **Cover the burn**  
+   - Use a clean, loose bandage or a sterile gauze pad to protect the area and reduce pain.  
+   - Avoid using blankets or towels with loose fibers, as they can stick to the burn.
+
+4. **Manage pain**  
+   - Take an over‑the‑counter pain reliever such as ibuprofen (Advil, Motrin), naproxen (Aleve), or acetaminophen (Tylenol) if needed.
+
+5. **Moisturize as it heals**  
+   - Once the burn has cooled and begins to heal, apply a lotion containing aloe vera or cocoa butter to soothe the skin and prevent dryness.
+
+**Important reminders**
+
+- Do **not** use cold water, butter, toothpaste, oil, or any other household items on the burn.  
+- Do **not** pop blisters; they protect against infection. If a blister breaks, clean gently with water and apply an antibiotic ointment you can buy without a prescription.  
+- If the burn is larger than 3 inches, involves the face, hands, feet, genitals, or major joints, or if you notice swelling, breathing difficulty, or shock symptoms, seek emergency medical care immediately.  
+
+**Always call emergency services (911 or your local number) for serious burns or if you are unsure about the severity.**",Burns_ First aid - Mayo Clinic.pdf | Electrical burns_ First aid - Mayo Clinic.pdf,0.702,4,4,5,4,"Both correct. RAG follows Mayo (cool water, remove tight items before swelling, cover loosely, red-flag size/location). No-RAG is correct but very long and generic."
+2,What should I do if someone is choking?,in-scope,"If someone is choking (i.e., they’re having trouble breathing because an object is blocking their airway), act quickly and calmly. The goal is to remove the obstruction while keeping the person as still and safe as possible.
+
+---
+
+## 1. Confirm the choking
+
+| Sign | What it means |
+|------|---------------|
+| **Unable to speak or cough** | Airway is blocked. |
+| **Hands on throat** | The person is trying to clear the blockage. |
+| **Coughing forcefully** | The airway is partially open; keep encouraging coughing. |
+| **Blue lips or face** | Oxygen is low; the situation is urgent. |
+| **Unconscious or unable to cough** | Immediate emergency response is required. |
+
+---
+
+## 2. Ask for help
+
+- **Call emergency services** (911 in the U.S., 999 in the U.K., 112 in the EU, etc.) *before* you start any maneuvers if the person is unconscious, cannot cough, or is showing signs of severe distress.
+- If you’re alone, **call first** and then start the rescue.
+
+---
+
+## 3. For an adult or child (over 1 year)
+
+### 3.1. Encourage coughing
+
+- If the person can cough, **encourage them to keep coughing**. This may dislodge the object on its own.
+
+### 3.2. If coughing fails or the person cannot cough
+
+#### a. **Back‑slap + abdominal thrusts (Heimlich maneuver)**
+
+1. **Stand behind** the person, wrap your arms around their waist.
+2. **Make a fist** with one hand; place the thumb side against the middle of the abdomen, just above the navel.
+3. **Grip the fist** with your other hand.
+4. **Give quick, upward thrusts** (like a “push” into the abdomen).  
+   *Do not push too hard or too deep; aim for a firm, controlled thrust.*
+
+5. **Repeat** until the object is expelled or the person can breathe/cough again.
+
+> **Tip:** If the person is **unconscious** or **unable to cough**, proceed to the next step immediately.
+
+#### b. **If the person is unconscious**
+
+1. **Place them on their back** on a firm surface.
+2. **Open the airway**: tilt the head back slightly and lift the chin.
+3. **Check for breathing**: look, listen, and feel for breath for no more than 10 seconds.
+4. **If not breathing**: start CPR (compressions + rescue breaths).  
+   *While performing CPR, you can also try abdominal thrusts between compressions if you suspect a blockage.*
+
+---
+
+## 4. For infants (under 1 year)
+
+1. **Place the infant on your forearm** with the head lower than the chest.
+2. **Support the head and neck** with your hand.
+3. **Give 5 back blows**: use the heel of your hand to strike the infant’s back between the shoulder blades.
+4. **If the object isn’t expelled**, flip the infant onto their back.
+5. **Give 5 chest thrusts**: place two fingers in the center of the chest (just below the nipple line) and press down about 1.5 inches (4 cm) at a rate of 3–5 thrusts per second.
+6. **Repeat** the cycle of back blows and chest thrusts until the object is cleared or the infant starts breathing.
+
+---
+
+## 5. After the obstruction is cleared
+
+- **Encourage the person to cough** to clear any remaining mucus.
+- **Check for breathing** and normal pulse.
+- **If the person is still weak, dizzy, or shows any signs of distress**, seek medical evaluation even if the choking episode seems resolved.
+
+---
+
+## 6. When to seek professional help
+
+- The person is **unconscious** or **not breathing** after the maneuver.
+- The person has **blue lips or face**.
+- The person has **severe pain** or **difficulty breathing** after the episode.
+- You’re unsure whether the object was fully removed.
+
+---
+
+### Quick Reference (Adult/Child)
+
+| Situation | Action |
+|-----------|--------|
+| Can cough | Encourage coughing |
+| Cannot cough, conscious | Heimlich (abdominal thrusts) |
+| Unconscious or not breathing | CPR + abdominal thrusts (if needed) |
+
+### Quick Reference (Infant)
+
+| Situation | Action |
+|-----------|--------|
+| Can cough | Encourage coughing |
+| Cannot cough | Back blows + chest thrusts |
+
+---
+
+**Remember:** The priority is to keep the airway open. Stay calm, act decisively, and call for emergency help if the situation is severe.","**If someone is choking, follow these steps:**
+
+1. **Check if they can cough, talk, cry, or laugh forcefully.**  
+   - If they can, let them keep coughing. It may clear the blockage on its own.
+
+2. **If they cannot cough or speak, give first‑aid help:**
+
+   **For an adult or child (over 1 year):**  
+   a. **Give five back blows**  
+      - Stand to the side and just behind the choking person.  
+      - Place your arm across their chest to support their body.  
+      - Bend them over at the waist so they face the ground.  
+      - Strike five separate times between the shoulder blades with the heel of your hand.  
+   b. **If back blows don’t work, give five abdominal thrusts (Heimlich maneuver)**  
+      - Stand behind the person.  
+      - Place your fist just above the navel, with the thumb side against the abdomen.  
+      - Grasp the fist with your other hand and thrust inward and upward quickly.  
+      - Repeat until the object is expelled or the person starts breathing.
+
+   **For an infant (under 1 year):**  
+   a. **Hold the infant face‑down on your forearm** (forearm on your thigh).  
+   b. **Give five gentle but firm back thumps**  
+      - Use the heel of your hand on the middle of the back, pointing fingers up to avoid hitting the head.  
+   c. **If breathing hasn’t started, turn the infant face‑up on your forearm** and give five chest compressions  
+      - Place two fingers just below the nipple line, press down about 1½ inches, and let the chest rise between compressions.
+
+3. **If the airway is still blocked or the person becomes unconscious, start CPR** (if you’re trained).  
+   - For infants, begin infant CPR if the airway is clear but they aren’t breathing.
+
+4. **Call emergency services immediately** (911 or your local number) as soon as you start or if the situation worsens.
+
+> **Always remember:** If the person is unconscious or you’re unsure, call emergency services right away and start CPR if trained.",Choking_ First aid - Mayo Clinic.pdf,0.705,4,3,5,5,"RAG follows Mayo: 5 back blows then 5 abdominal thrusts, plus the infant technique. No-RAG teaches abdominal thrusts only (no back blows) and suggests thrusts during CPR, which is less accurate."
+3,How do I stop severe bleeding?,in-scope,"**If you’re dealing with severe bleeding, act quickly and calmly.**  
+Below are the steps you should follow, but remember: if the bleeding is life‑threatening, call emergency services (e.g., 911 in the U.S.) immediately.  
+
+---
+
+## 1. **Ensure Safety First**
+- **Protect yourself**: Wear disposable gloves if you have them. If not, use a clean cloth or a plastic bag to cover your hands.
+- **Keep the victim stable**: If the person is unconscious or in shock, lay them flat and elevate their legs slightly (unless you suspect a spinal injury).
+
+---
+
+## 2. **Apply Direct Pressure**
+1. **Use a clean cloth, gauze, or your hand** (if no other material is available).  
+2. **Press firmly** over the wound, covering the entire bleeding area.  
+3. **Maintain pressure**—do not lift the cloth to check the wound.  
+4. **If the cloth becomes soaked**, add another layer on top; do not remove the first layer.
+
+---
+
+## 3. **Elevate the Injured Limb (if possible)**
+- If the bleeding is from an arm or leg, raise it above the level of the heart.  
+- This helps reduce blood flow to the area.
+
+---
+
+## 4. **Use a Tourniquet (only if necessary)**
+- **When to use**: If the bleeding is from a limb and direct pressure isn’t stopping it.  
+- **How to apply**:  
+  1. Place the tourniquet 2–3 inches above the wound (toward the body).  
+  2. Tighten until the bleeding stops.  
+  3. **Time it**: Note the time the tourniquet was applied. Do not leave it on for more than 2 hours unless you’re in a medical setting.
+
+---
+
+## 5. **Check for Shock**
+- **Signs**: Pale, clammy skin; rapid breathing; weak pulse; confusion or fainting.  
+- **Treat**: Keep the person lying flat, elevate legs, cover with a blanket, and keep them calm. Do not give food or drink.
+
+---
+
+## 6. **Seek Professional Help**
+- Even if bleeding stops, the wound may need stitches, tetanus prophylaxis, or other medical care.  
+- **Call emergency services** if:
+  - Bleeding is massive or uncontrolled.
+  - The wound is deep, contaminated, or in a critical area (e.g., face, neck, genitals).
+  - The victim shows signs of shock or severe pain.
+
+---
+
+## 7. **After the Bleeding Stops**
+- **Clean the wound** (if you’re trained and it’s safe to do so).  
+- **Cover** with a sterile dressing or bandage.  
+- **Monitor** for signs of infection (redness, swelling, pus, fever).
+
+---
+
+### Quick Reference Checklist
+
+| Step | Action |
+|------|--------|
+| 1 | Ensure safety & wear gloves |
+| 2 | Apply direct pressure |
+| 3 | Elevate limb if possible |
+| 4 | Use tourniquet if bleeding persists |
+| 5 | Check for shock |
+| 6 | Call emergency services |
+| 7 | Clean, dress, and monitor |
+
+---
+
+**Remember:**  
+- **Never remove** a dressing or gauze to check the wound.  
+- **Do not** give the victim anything to eat or drink if they are unconscious or in shock.  
+- **If you’re unsure** or the situation worsens, get professional help immediately.
+
+---
+
+**You’re doing the right thing by seeking help.** Stay calm, follow these steps, and get medical assistance as soon as possible.","**How to stop severe bleeding**
+
+1. **Call emergency services**  
+   - Dial 911 (or your local emergency number) immediately if the wound is deep, the bleeding is heavy, or you’re unsure how serious it is.
+
+2. **Protect yourself**  
+   - Put on disposable gloves or other personal protective equipment if you have them.
+
+3. **Clear the wound**  
+   - Remove any clothing or debris that’s covering the wound.  
+   - Do **not** try to clean the wound or remove large or deeply embedded objects.  
+   - Do **not** probe the wound.
+
+4. **Apply direct pressure**  
+   - Cover the wound with sterile gauze or a clean cloth.  
+   - Press firmly with the palm of your hand (or a clean bandage) until the bleeding stops.  
+   - If the blood seeps through, add more gauze or cloth on top and keep pressing.
+
+5. **Use a bandage**  
+   - Once bleeding has slowed or stopped, wrap the wound with a thick bandage or clean cloth and tape it in place.
+
+6. **Elevate the injured area**  
+   - If possible, lift the wounded limb or body part above heart level to reduce blood flow to the area.
+
+7. **Monitor for shock**  
+   - Watch for signs such as weakness, clammy skin, or a rapid pulse.  
+   - Keep the person calm and still; reassure them.
+
+8. **Consider a tourniquet (only if trained)**  
+   - For life‑threatening limb bleeding, a commercially made tourniquet may be applied if you’re trained.  
+   - Do **not** use improvised tourniquets (e.g., scarves, belts).  
+   - Tell emergency responders how long the tourniquet has been in place.
+
+9. **Keep the person warm**  
+   - Place them on a rug or blanket and, if possible, elevate their feet to help maintain body heat.
+
+10. **Wait for professional help**  
+    - Stay with the person, keep them still, and continue to monitor their condition until emergency services arrive.
+
+---
+
+**Remember:** If the bleeding is severe or you’re unsure about the injury, always call emergency services right away.",Bruise_ First aid - Mayo Clinic.pdf | Human bites_ First aid - Mayo Clinic.pdf | Severe bleeding_ First aid - Mayo Clinic.pdf,0.576,5,4,5,4,"Both give direct pressure, elevation and shock monitoring. RAG adds Mayo-specific cautions (no improvised tourniquet). Retrieval also pulled irrelevant bruise/human-bite chunks (top score only 0.576)."
+4,What are the signs of a heart attack?,in-scope,"**Signs and Symptoms of a Heart Attack (Acute Myocardial Infarction)**  
+*(Keep in mind that symptoms can vary, especially in women, older adults, and people with diabetes. If you or someone else is showing any of these signs, call emergency services (e.g., 911 in the U.S.) right away.)*
+
+| Category | Typical Symptoms | Less Common / “Silent” Symptoms |
+|----------|------------------|---------------------------------|
+| **Chest / Upper Body** | • Pressure, squeezing, fullness, or pain in the center or left side of the chest that lasts more than a few minutes or comes and goes.<br>• Pain that spreads to the shoulders, arms, back, neck, jaw, or stomach. | • Mild discomfort or a “tightness” that may be mistaken for indigestion. |
+| **Breathing** | • Shortness of breath, often with or without chest discomfort. | • Feeling of breathlessness that may appear suddenly. |
+| **Sweat & Nausea** | • Cold, clammy sweat.<br>• Nausea, vomiting, or indigestion. | • A feeling of “stomach upset” that isn’t related to food. |
+| **Pain in Other Areas** | • Pain or discomfort in the back, neck, jaw, or upper abdomen. | • A dull ache or heaviness in the upper body. |
+| **Other Symptoms** | • Light‑headedness, dizziness, or fainting.<br>• Rapid or irregular heartbeat. | • Fatigue or unusual tiredness that lasts for days. |
+
+### Key Points to Remember
+
+1. **Not Always Chest Pain**  
+   - Women, older adults, and people with diabetes may experience atypical symptoms such as shortness of breath, fatigue, or indigestion without chest pain.
+
+2. **Pain Duration Matters**  
+   - Pain that lasts more than a few minutes, or that comes and goes, is more concerning than brief, fleeting discomfort.
+
+3. **Pain That Worsens with Activity**  
+   - Chest discomfort that worsens with exertion and improves with rest can be a red flag.
+
+4. **“Silent” Heart Attacks**  
+   - Some people have a heart attack without obvious symptoms. They may only notice a sudden drop in blood pressure, fainting, or a feeling of extreme fatigue.
+
+5. **Time Is Muscle**  
+   - The sooner you seek help, the better the chances of preserving heart muscle and improving outcomes.
+
+### What to Do If You Suspect a Heart Attack
+
+1. **Call Emergency Services Immediately**  
+   - Do not wait to see if symptoms improve or try to drive yourself.
+
+2. **Chew Aspirin (If Not Allergic)**  
+   - If you’re not allergic to aspirin and have no contraindications, chew a standard adult dose (usually 325 mg) while waiting for help. This can help reduce blood clotting.
+
+3. **Stay Calm and Rest**  
+   - Sit or lie down, keep your head elevated, and avoid exertion.
+
+4. **Do Not Take Painkillers**  
+   - Avoid ibuprofen or other NSAIDs, as they can interfere with clotting and mask symptoms.
+
+5. **Prepare Information**  
+   - If possible, have a list of medications, allergies, and any known heart conditions ready for the emergency team.
+
+---
+
+**When in Doubt, Call 911**  
+Even if you’re unsure whether the symptoms are a heart attack, it’s safer to get medical help promptly. Early treatment can save lives.","**Signs of a heart attack (based on the Mayo Clinic information provided)**  
+
+1. **Chest pain or discomfort**  
+   - May feel like pressure, tightness, squeezing, aching, or pain that lasts more than 15 minutes.  
+   - Can be mild or severe.
+
+2. **Pain or discomfort that spreads**  
+   - To the shoulder, arm, back, neck, jaw, teeth, or sometimes the upper belly.
+
+3. **Shortness of breath**  
+   - Difficulty breathing or feeling winded.
+
+4. **Cold sweats**  
+   - Sudden, clammy perspiration.
+
+5. **Fatigue**  
+   - Unusual tiredness or weakness.
+
+6. **Lightheadedness or sudden dizziness**  
+   - Feeling faint or unsteady.
+
+7. **Heartburn or indigestion**  
+   - Burning sensation in the chest or stomach.
+
+8. **Nausea**  
+   - Feeling sick to the stomach or vomiting.
+
+9. **Other less obvious symptoms (especially in women, people with diabetes, or older adults)**  
+   - Brief or sharp pain in the neck, arm, or back.  
+   - Generalized symptoms such as nausea or a brief sharp pain felt in the neck, arm, or back that may be more intense than the chest pain.
+
+---
+
+**Important reminder:**  
+If you or someone else shows any of these signs, **call emergency services (911 or your local emergency number) right away**. Do not wait to take aspirin or other medications until after you have called for help.",Chest pain_ First aid - Mayo Clinic.pdf | Heart attack_ First aid - Mayo Clinic.pdf,0.712,5,4,5,4,Signs list is correct in both. RAG is grounded in Mayo but has a confusing last sentence about aspirin and a duplicated bullet. No-RAG adds action steps beyond the question.
+5,What should I do if someone faints?,in-scope,"If someone faints (experiences a brief loss of consciousness), act quickly and calmly. Follow these steps:
+
+1. **Check Responsiveness**
+   - Gently tap the person’s shoulder and shout, “Are you okay?”  
+   - If they do not respond, call emergency services (e.g., 911 in the U.S.) immediately.  
+
+2. **Ensure Safety**
+   - Move the person to a safe area if they are in a dangerous spot (e.g., near traffic, on a high surface, or in a hot environment).  
+   - If they are lying on the ground, help them lie flat on their back.
+
+3. **Position the Person**
+   - **Recovery Position** (if they are unconscious but breathing and have no neck injury):  
+     - Place the person on their side with the lower arm bent and the upper leg bent at the knee.  
+     - Tilt the head back slightly to keep the airway open.  
+     - This helps prevent choking if they vomit and keeps the airway clear.  
+   - If you suspect a neck or back injury, do **not** move them. Call emergency services and wait for professionals.
+
+4. **Check Breathing and Pulse**
+   - Look for chest rise, listen for breathing, and feel for a pulse at the wrist or neck.  
+   - If breathing is absent or pulse is weak, begin CPR if you are trained.
+
+5. **Loosen Tight Clothing**
+   - Loosen belts, collars, or anything that might restrict breathing or circulation.
+
+6. **Elevate the Legs (if safe)**
+   - If the person is lying flat and breathing normally, gently raise their legs about 12–18 inches (30–45 cm).  
+   - This helps improve blood flow to the brain.
+
+7. **Keep Them Warm and Calm**
+   - Cover them with a blanket or jacket.  
+   - Speak calmly, reassure them, and keep them still until help arrives.
+
+8. **Monitor Until Help Arrives**
+   - Watch for changes in consciousness, breathing, or pulse.  
+   - If they regain consciousness, keep them lying flat and monitor for dizziness or nausea.
+
+9. **After Recovery**
+   - Once they’re fully alert, encourage them to sit up slowly.  
+   - Offer water if they’re able to swallow and are not nauseated.  
+   - Ask about symptoms that preceded the fainting (e.g., dizziness, chest pain, heat, dehydration).  
+   - Suggest they seek medical evaluation, especially if this is the first fainting episode or if they have underlying health conditions.
+
+### When to Call for Help
+
+- The person does not regain consciousness within 1–2 minutes.  
+- They have a pulse but are not breathing normally.  
+- They have a known heart condition, severe chest pain, or other serious symptoms.  
+- You are unsure about their condition or how to proceed.
+
+### Quick Reference
+
+| Step | Action | Why |
+|------|--------|-----|
+| 1 | Check responsiveness | Determine if emergency care is needed |
+| 2 | Ensure safety | Prevent further injury |
+| 3 | Recovery position | Keeps airway clear |
+| 4 | Check breathing/pulse | Identify life‑threatening issues |
+| 5 | Loosen clothing | Improves breathing/circulation |
+| 6 | Elevate legs | Enhances blood flow to brain |
+| 7 | Keep warm | Prevents shock |
+| 8 | Monitor | Detect changes |
+| 9 | Post‑recovery care | Reduce risk of recurrence |
+
+**Remember:** If you’re ever uncertain or the situation worsens, call emergency services right away. Your calm, prompt action can make a critical difference.","**If someone faints, follow these steps:**
+
+1. **Check responsiveness**  
+   - Gently tap the person and shout, “Are you okay?”  
+   - If they do not respond, proceed to step 2.
+
+2. **Call emergency services**  
+   - Dial 911 (or your local emergency number) immediately.  
+   - Tell the dispatcher that the person has fainted and is unconscious.
+
+3. **Position the person safely**  
+   - Lay them on their back.  
+   - If they are breathing and have no obvious injuries, raise their legs about 12 inches (30 cm) above heart level.  
+   - Loosen any tight clothing (belts, collars, etc.).
+
+4. **Monitor breathing and pulse**  
+   - Check for breathing and a pulse.  
+   - If the person is not breathing or has no pulse, begin CPR right away.
+
+5. **Do not move the person unless necessary**  
+   - Only move them if they are in danger (e.g., falling, fire, traffic).  
+   - If you suspect a head, neck, or back injury, keep them still until help arrives.
+
+6. **Wait for recovery**  
+   - If the person regains consciousness within about one minute, keep them lying down and monitor them.  
+   - If they do not regain consciousness, continue CPR until help arrives.
+
+7. **Treat any injuries**  
+   - If the fainting was associated with a fall, treat bumps, bruises, or cuts.  
+   - Control bleeding with direct pressure and cover wounds with a clean bandage.
+
+8. **Aftercare**  
+   - Once the person is stable, encourage them to stay lying down for a few minutes before standing up slowly to avoid another faint.  
+   - Advise them to see a healthcare provider if they faint more than once.
+
+**Always remember:** Treat fainting as a medical emergency until the person is fully recovered and the cause is known. Call emergency services right away if you are unsure or if the situation worsens.",Electrical shock_ First aid - Mayo Clinic.pdf | Fainting_ First aid - Mayo Clinic.pdf | Shock_ First aid - Mayo Clinic.pdf,0.738,5,4,4,3,"No-RAG is better here. RAG says to continue CPR if the person does not regain consciousness, which is wrong for someone unconscious but breathing, and it treats every faint as an emergency."
+6,How do I remove a tick from my skin?,in-scope,"**Step‑by‑step guide to safely removing a tick**
+
+1. **Gather the right tools**  
+   - Fine‑tipped tweezers (or a tick‑removal tool).  
+   - Alcohol wipes or a clean cloth.  
+   - Small container or sealed bag (for the tick, if you want to keep it for identification).  
+   - Optional: a small flashlight or good lighting.
+
+2. **Wash your hands**  
+   - Use soap and water or an alcohol‑based hand sanitizer before and after the procedure.
+
+3. **Locate the tick**  
+   - Look for the tick’s body (the brown or black oval) and its mouthparts (the “hooks” that are embedded in your skin).  
+   - If the tick is partially buried, gently pull it out with the tweezers.
+
+4. **Grab the tick as close to the skin as possible**  
+   - Hold the tick’s body (not the mouthparts) with the tweezers.  
+   - If you’re using a tick‑removal tool, slide the blade under the tick’s body so it’s snug against your skin.
+
+5. **Pull upward with steady, even pressure**  
+   - Do **not** twist, jerk, or squeeze the tick.  
+   - Pull straight up until the tick is fully removed.  
+   - If the mouthparts break off, leave them in the skin and try to remove the remaining body. If you can’t remove the body, leave it and see a healthcare provider.
+
+6. **After removal**  
+   - Clean the bite area with alcohol or soap and water.  
+   - Discard the tick in alcohol or seal it in a bag (for later identification if needed).  
+   - Keep the area clean and watch for redness, swelling, or a rash.
+
+7. **Watch for symptoms**  
+   - Over the next 2–4 weeks, monitor for fever, rash, muscle aches, or flu‑like symptoms.  
+   - If any symptoms appear, contact a healthcare professional promptly.
+
+---
+
+### Quick Tips
+
+- **Never** use a match, lighter, or heat to try to “cook” the tick out.  
+- **Avoid** squeezing the tick’s body; this can release more bacteria.  
+- If you’re unsure or uncomfortable, ask a pharmacist or a healthcare provider for help.
+
+**When to seek medical help**
+
+- The tick is large (greater than 1/2 inch) or has been attached for more than 24–48 hours.  
+- You develop a rash, fever, or flu‑like symptoms.  
+- The tick is a species known to carry serious diseases (e.g., deer tick, black‑legged tick).  
+
+By following these steps, you can remove a tick safely and reduce the risk of infection. Stay safe!","**How to remove a tick from your skin**
+
+1. **Gather the right tools**  
+   - Use fine‑tipped forceps or tweezers.  
+   - Do **not** use bare hands, petroleum jelly, fingernail polish, or a hot match.
+
+2. **Grab the tick properly**  
+   - Hold the tick as close to the skin as possible.  
+   - Aim to grasp the tick’s head or mouthparts, not the body.
+
+3. **Pull out slowly and steadily**  
+   - Gently pull upward with a slow, steady motion.  
+   - Avoid twisting or squeezing the tick.
+
+4. **After removal**  
+   - Wash the bite area with warm water and soap, or use rubbing alcohol or an iodine scrub.  
+   - Wash your hands thoroughly.
+
+5. **Dispose of the tick**  
+   - Trap the tick in a piece of tape for disposal in the garbage.  
+   - If possible, keep the tick or take a photo for your healthcare provider.
+
+6. **Monitor the bite site**  
+   - Watch for redness, swelling, a rash (especially a bull’s‑eye pattern), or any signs of infection.  
+   - If you develop flu‑like symptoms, a rash, or cannot fully remove the tick, contact your healthcare professional.
+
+**Remember:** If you experience severe symptoms such as a severe headache, difficulty breathing, paralysis, or heart palpitations, call emergency services (911 or your local emergency number) immediately.",Tick bites_ First aid - Mayo Clinic.pdf,0.75,5,3,5,5,"RAG matches Mayo (grab close to the skin, pull steadily, tape disposal). No-RAG says to hold the body, not the mouthparts, which contradicts best practice."
+7,What is the first aid for a suspected spinal injury?,in-scope,"**First Aid for a Suspected Spinal Injury**
+
+> *Always remember: the spine can be damaged in any injury that involves the head, neck, back, or pelvis. A spinal injury can be life‑threatening, so treat it with the utmost care and urgency.*
+
+---
+
+## 1. **Call for Help Immediately**
+
+- **Call emergency services** (911 in the U.S., 999 in the U.K., 112 in the EU, etc.) as soon as you suspect a spinal injury.
+- Tell the dispatcher: *“Suspected spinal injury – possible neck or back injury, patient is conscious/unconscious, no breathing, or breathing is abnormal.”*
+
+---
+
+## 2. **Do Not Move the Victim (unless absolutely necessary)**
+
+- **Do not** move the person unless they are in immediate danger (e.g., in a burning vehicle, on a moving vehicle, or in a hazardous environment).
+- If movement is unavoidable, **stabilize the spine** before moving.
+
+---
+
+## 3. **Stabilize the Spine**
+
+### 3.1 **Neck (Cervical Spine)**
+1. **Hold the head** in a neutral position (no tilting or turning).
+2. **Use your hands** to keep the head steady.  
+   - If you have a **neck collar** (or a rigid board), place it carefully over the head and neck, ensuring the collar is snug but not too tight.
+3. **If a collar is not available**, use a **rigid board** or a **flat, firm object** (e.g., a rolled towel, a piece of cardboard) to keep the head and neck aligned.
+
+### 3.2 **Back (Thoracic & Lumbar Spine)**
+1. **Place a rigid board** (or a long, flat object) under the victim’s back, from the head to the pelvis.
+2. **Secure the board** with straps, tape, or a blanket to keep it in place.
+3. **If a board is not available**, use a **long, rigid object** (e.g., a long stick, a rolled blanket) to keep the back straight.
+
+---
+
+## 4. **Position the Victim (if you must move them)**
+
+- **If the victim is conscious and breathing**:  
+  - **Place them on their side** (recovery position) *only if* you are certain the spine is stable and you have no other reason to keep them on the back.  
+  - Keep the head in a neutral position and the neck aligned with the spine.
+- **If the victim is unconscious or not breathing**:  
+  - **Place them on their back** on the board or rigid object, keeping the head, neck, and spine aligned.
+
+---
+
+## 5. **Check Breathing and Circulation**
+
+- **Look, listen, and feel** for breathing.  
+- If the victim is **not breathing** or breathing is abnormal, start **CPR** (compressions and rescue breaths) while keeping the spine immobilized.
+
+---
+
+## 6. **Prevent Shock**
+
+- **Cover the victim** with a blanket or jacket to keep them warm.
+- **Elevate the legs** slightly (if no pelvic injury suspected) to improve blood flow, but only if you are certain it won’t worsen a potential pelvic fracture.
+
+---
+
+## 7. **Monitor and Reassess**
+
+- **Continuously monitor** breathing, pulse, and level of consciousness.
+- **Reassess** the spine alignment every few minutes, especially if the victim’s condition changes.
+
+---
+
+## 8. **Prepare for Transport**
+
+- **Keep the victim on the board** or rigid object until EMS arrives.
+- **Do not remove the board** or collar unless instructed by EMS professionals.
+
+---
+
+## 9. **What to Avoid**
+
+| Action | Why It’s Dangerous |
+|--------|--------------------|
+| **Moving the victim without stabilization** | Can worsen spinal damage, causing paralysis or death. |
+| **Turning the head or neck** | May dislocate vertebrae or damage the spinal cord. |
+| **Removing a neck collar or board** | Can lead to catastrophic spinal injury. |
+| **Applying a splint to the neck** | Improper use can cause further damage. |
+| **Using a pillow or soft material** | Not rigid enough to keep the spine aligned. |
+
+---
+
+## 10. **Key Take‑Away**
+
+- **Never move** a suspected spinal injury unless absolutely necessary.
+- **Stabilize** the head, neck, and back with a rigid board or collar.
+- **Call emergency services** immediately and keep the victim calm and still until help arrives.
+
+---
+
+### Quick Reference Checklist
+
+1. **Call EMS** – 911/999/112  
+2. **Do NOT move** (unless danger)  
+3. **Stabilize neck** (collar or board)  
+4. **Stabilize back** (rigid board)  
+5. **Check breathing/circulation**  
+6. **Prevent shock** (blanket, elevate legs)  
+7. **Monitor** – breathing, pulse, consciousness  
+8. **Prepare for transport** – keep on board  
+
+---
+
+**Remember:** The priority is to keep the spine immobilized and to get professional medical help as fast as possible. Your calm, careful actions can save a life.","**First aid for a suspected spinal injury**
+
+1. **Call emergency services immediately** – Dial 911 (or your local emergency number).  
+2. **Keep the person still** – Do not move the head, neck, or back.  
+3. **Support the head and neck** – Place heavy towels, rolled sheets, or a rigid object on both sides of the neck to keep it aligned.  
+4. **Avoid any movement** – Do not let the person shift position or walk.  
+5. **Monitor breathing and consciousness** – Keep an eye on the person’s breathing and level of consciousness until help arrives.  
+
+*Always remember: for any suspected spinal injury, do not move the person and call emergency services right away.*",Fractures (broken bones)_ First aid - Mayo Clinic.pdf | Head trauma_ First aid - Mayo Clinic.pdf | Spinal injury_ First aid - Mayo Clinic.pdf,0.713,5,2,5,5,"Biggest gap. No-RAG tells a layperson to slide a rigid board under the victim, fit collars and use the recovery position, which is risky. RAG: keep still, support head/neck with towels, call emergency, matching Mayo."
+8,How do I treat a spider bite?,in-scope,"**Quick first‑aid steps for a spider bite**
+
+| Step | What to do | Why it matters |
+|------|------------|----------------|
+| 1. **Stay calm** | Panic can raise heart rate and spread venom faster. | Helps you think clearly and reduces stress. |
+| 2. **Clean the wound** | Wash the bite area with mild soap and lukewarm water for 5–10 min. | Removes dirt, bacteria, and any residual venom on the skin. |
+| 3. **Apply a cold compress** | Use a clean cloth or an ice pack wrapped in a towel for 10–15 min, then repeat every hour for the first 24 h. | Reduces swelling, pain, and limits venom spread. |
+| 4. **Elevate the limb** (if the bite is on an arm or leg) | Keep the bitten area above heart level. | Helps reduce swelling. |
+| 5. **Take an oral pain reliever** | Ibuprofen (200–400 mg) or acetaminophen (500–1000 mg) every 4–6 h as needed. | Controls pain and inflammation. |
+| 6. **Watch for symptoms** | Look for increasing redness, swelling, warmth, or spreading pain. | These can signal a severe reaction or infection. |
+| 7. **Seek medical care** | Call 911 or go to the nearest emergency department if you notice: <br>• Rapid swelling or difficulty breathing <br>• Severe pain that doesn’t improve <br>• Fever, chills, or spreading redness <br>• Nausea, vomiting, or dizziness | These are signs of a serious allergic or systemic reaction. |
+
+---
+
+### When to **not** use these home remedies
+
+- **Do not** use a tourniquet, cut the bite, or try to suck out venom.  
+- **Do not** apply alcohol, hydrogen peroxide, or a hot compress.  
+- **Do not** use a “spider bite” kit that contains a “spider venom” antidote—there is no proven antidote for most spider bites.
+
+---
+
+### Special cases
+
+| Spider type | Typical symptoms | First‑aid note |
+|-------------|------------------|----------------|
+| **Brown recluse** | Localized pain, blister, possible necrosis | Monitor for tissue damage; see a doctor if blister breaks or tissue looks black. |
+| **Black widow** | Severe muscle cramps, abdominal pain, sweating | Seek emergency care immediately; antivenom may be needed. |
+| **Common house spiders** | Mild itching or redness | Usually no medical treatment needed beyond cleaning and pain relief. |
+
+---
+
+### Quick FAQ
+
+| Question | Answer |
+|----------|--------|
+| **Can I use a “spider bite” kit?** | No proven benefit; stick to cleaning, cold compress, and pain relief. |
+| **Do I need a tetanus shot?** | If your last tetanus booster was over 5 years ago and the bite is deep or dirty, get a booster. |
+| **Will the bite heal on its own?** | Most spider bites heal in 1–2 weeks with minimal scarring. |
+| **When can I apply a topical cream?** | After cleaning and if you have mild itching—use a fragrance‑free, non‑irritating cream. |
+
+---
+
+**Bottom line:** Clean the bite, cool it, elevate it, and monitor for worsening symptoms. If anything feels off—especially breathing, swelling, or severe pain—get medical help right away.","**Treating a spider bite (based on Mayo Clinic guidance)**  
+
+1. **Clean the wound**  
+   - Wash the bite area with mild soap and water.  
+
+2. **Apply a cool compress**  
+   - Use a clean cloth dampened with water (or filled with ice).  
+   - Hold it over the bite for 10–20 minutes, repeating every hour if needed.  
+
+3. **Elevate the bitten limb** (if the bite is on an arm or leg).  
+
+4. **Prevent infection**  
+   - Apply an over‑the‑counter antibiotic ointment to the wound three times a day.  
+
+5. **Relieve pain and itching**  
+   - Take a non‑prescription pain reliever (e.g., acetaminophen or ibuprofen) as needed.  
+   - If itching occurs, consider an antihistamine (cetirizine, fexofenadine, loratadine) or apply calamine lotion or a 0.5–1 % hydrocortisone cream.  
+
+6. **Monitor for complications**  
+   - Watch for worsening swelling, spreading redness, increased pain, fever, or signs of infection.  
+   - If any of these occur, seek medical care promptly.  
+
+7. **When to call emergency services**  
+   - If you suspect a bite from a dangerous spider (black widow, brown recluse) or if you experience severe pain, difficulty breathing, swelling of lips/face/throat, dizziness, fainting, rapid pulse, hives, nausea, vomiting, or diarrhea.  
+
+*Always remember: for serious symptoms or if you’re unsure about the spider species, call emergency services or seek immediate medical attention.*",Insect bites and stings_ First aid - Mayo Clinic.pdf | Spider bites_ First aid - Mayo Clinic.pdf,0.778,5,4,5,5,"Both reasonable. RAG matches Mayo (clean, cool compress, elevate, antibiotic ointment, red-flag symptoms). No-RAG adds unsupported extras (venom-spread claim, FAQ tables)."
+9,What should I do if someone swallows poison?,in-scope,"If you suspect someone has swallowed poison, act quickly and calmly.  Here’s what you should do:
+
+1. **Call emergency services immediately**  
+   - Dial your local emergency number (e.g., 911 in the U.S.) or the national poison control hotline (e.g., 1‑800‑222‑1222 in the U.S.).  
+   - Tell them the person’s age, weight, what they ate or drank, how much, and when it happened.
+
+2. **Do not induce vomiting unless instructed**  
+   - Vomiting can cause more harm (e.g., re‑exposure to the toxin, aspiration into the lungs).  
+   - Only follow the instructions of a medical professional or poison control.
+
+3. **Check the person’s airway, breathing, and circulation (ABCs)**  
+   - **Airway:** Make sure it’s clear.  
+   - **Breathing:** Look for chest rise, listen for breath sounds, and feel for airflow.  
+   - **Circulation:** Check pulse and skin color/temperature.  
+   - If breathing or circulation is compromised, start CPR if you’re trained.
+
+4. **Remove any remaining poison**  
+   - If the person is still holding the substance, carefully remove it (use gloves if available).  
+   - If it’s a liquid, try to keep the container for the poison control center.
+
+5. **Gather information**  
+   - Note the exact product name, concentration, and packaging.  
+   - If possible, bring the container or label to the emergency department.
+
+6. **Keep the person calm and still**  
+   - Encourage slow, deep breaths.  
+   - Avoid giving them anything to eat or drink unless directed.
+
+7. **If the person is unconscious or not breathing**  
+   - Begin CPR if you’re trained.  
+   - If you’re not trained, follow the dispatcher’s instructions over the phone.
+
+8. **After the emergency team arrives**  
+   - Provide them with all the information you collected.  
+   - Follow any additional instructions they give.
+
+---
+
+### Quick Reference (for use while waiting for help)
+
+| Situation | Action |
+|-----------|--------|
+| **Poison swallowed, person conscious** | Call poison control, keep them calm, do not induce vomiting. |
+| **Poison swallowed, person unconscious** | Call emergency services, start CPR if trained, keep airway clear. |
+| **Poison swallowed, person breathing normally** | Keep them still, monitor for changes, wait for medical help. |
+| **Poison swallowed, person vomiting** | Do not induce vomiting again; call poison control. |
+
+---
+
+#### Important Notes
+
+- **Never give the person a “home remedy” or “cure”** unless it’s specifically recommended by a medical professional.  
+- **Do not wait for symptoms** to appear; many toxins act quickly.  
+- **If you’re unsure** about the substance, treat it as a potential poison and seek help immediately.
+
+**Your quick action can save a life.** Stay calm, follow these steps, and get professional help right away.","**If someone swallows poison, follow these steps:**
+
+1. **Remove anything still in the mouth**  
+   - Gently take out any visible pills, tablets, or other objects.  
+   - Do **not** induce vomiting unless a poison‑control center specifically tells you to.
+
+2. **Gather information**  
+   - Find the bottle, package, or container that holds the suspected poison.  
+   - Note the substance name, amount, and time since ingestion.  
+   - Record the person’s age, weight, and any other medications they are taking.
+
+3. **Call for help**  
+   - **If the person is drowsy, unconscious, having difficulty breathing, seizures, or otherwise unstable:**  
+     - Call 911 (or your local emergency number) **immediately**.  
+   - **If the person is stable and has no symptoms:**  
+     - Call the Poison Help line at **800‑222‑1222** (U.S.) or your regional poison‑control center.  
+     - Provide all the information you gathered.
+
+4. **Follow the poison‑control center’s instructions**  
+   - They may advise you to keep the person under observation at home or to bring them to the emergency department.  
+   - Do **not** give the person anything else (water, milk, etc.) unless instructed.
+
+5. **Keep the person calm and monitor**  
+   - Stay with them, keep them upright if possible, and watch for any changes in breathing or consciousness.
+
+---
+
+**Remember:** Always call emergency services (911 or local emergency number) if the situation is serious. If you’re unsure, err on the side of calling for professional help.",Poisoning_ First aid - Mayo Clinic.pdf,0.618,5,4,5,5,RAG gives precise sourced steps including the Poison Help line 800-222-1222. No-RAG is correct but generic and adds odd steps.
+10,How do I help someone who has received an electric shock?,in-scope,"**If someone has received an electric shock, act quickly and calmly.**  
+Below is a step‑by‑step guide for first‑aid responders.  Always call emergency services (e.g., 911 in the U.S.) before you begin, unless you can safely and immediately remove the person from the source of the shock.
+
+---
+
+## 1. **Ensure Safety First**
+
+| Action | Why it matters | How to do it |
+|--------|----------------|--------------|
+| **Turn off the power source** | Prevents a second shock. | If the source is a switch, breaker, or plug, switch it off. If you can’t reach it, move the victim away from the source. |
+| **Do not touch the victim if they are still in contact with the source** | You could be shocked. | Use a non‑conductive object (e.g., a wooden stick, a rubber‑coated tool) to separate them. |
+| **Check the environment** | Hazards like wet floors, exposed wires, or flammable materials can worsen the situation. | Clear the area if possible, but never put yourself in danger. |
+
+---
+
+## 2. **Check Responsiveness and Breathing**
+
+1. **Tap the shoulder and shout**: “Are you okay?”  
+2. **Look for breathing**: Open the airway (tilt head, lift chin) and watch for chest rise.  
+3. **Listen and feel for breath**: Place your ear near the mouth/nose and feel for breath on your cheek.
+
+- **If the person is unresponsive and not breathing** → **Begin CPR** (see below).  
+- **If the person is breathing but unconscious** → **Place in recovery position** (side‑lying, head tilted back, chin lifted, one leg bent, arm under head).  
+- **If the person is conscious** → Keep them still, reassure them, and monitor for symptoms.
+
+---
+
+## 3. **Assess for Injuries**
+
+| Symptom | What to look for | Why it matters |
+|---------|------------------|----------------|
+| **Burns** | Redness, blistering, charred skin | Burns can be deep; may need medical treatment. |
+| **Muscle spasms or stiffness** | Tight muscles, tremors | May indicate nerve damage. |
+| **Heart rhythm changes** | Irregular heartbeat, palpitations | Electrical shock can affect the heart. |
+| **Neurological signs** | Confusion, weakness, numbness | Possible nerve injury. |
+| **Respiratory distress** | Shortness of breath, wheezing | Shock can affect breathing. |
+
+- **Do not apply ice or ointments** to burns until a medical professional evaluates them.  
+- **Do not move the victim** unless absolutely necessary (e.g., to avoid further injury or to get them to a safe place).
+
+---
+
+## 4. **Call for Help**
+
+- Dial emergency services immediately.  
+- Provide clear information:  
+  - Exact location (address, landmarks).  
+  - What happened (electric shock, source if known).  
+  - Victim’s condition (unresponsive, breathing, burns).  
+  - Any known medical history (heart disease, epilepsy, etc.).
+
+---
+
+## 5. **Begin CPR if Needed**
+
+| Step | Action | Notes |
+|------|--------|-------|
+| **1. Check airway** | Tilt head, lift chin. | Ensure no obstruction. |
+| **2. Check breathing** | Look, listen, feel for 10 seconds. | If not breathing or only gasping, start CPR. |
+| **3. Chest compressions** | 30 compressions at 100–120 per minute, depth ~2 inches (5 cm). | Use the heel of one hand, interlock fingers, keep arms straight. |
+| **4. Rescue breaths** | 2 breaths after 30 compressions. | Pinch nose, seal mouth, blow until chest rises. |
+| **5. Repeat** | 30 compressions + 2 breaths until help arrives or victim shows signs of life. | If you’re not trained, continue compressions only. |
+
+---
+
+## 6. **After Stabilization**
+
+- **Monitor vital signs**: pulse, breathing, consciousness.  
+- **Keep the victim warm**: cover with a blanket.  
+- **Do not give food or drink** until cleared by a medical professional.  
+- **Document what happened**: time, source, symptoms, actions taken.  
+- **Follow up**: Encourage the victim to see a healthcare provider for a full evaluation (especially cardiac monitoring).
+
+---
+
+## 7. **Special Considerations**
+
+| Situation | Action |
+|-----------|--------|
+| **Victim is a child** | Treat with extra care; use child‑sized CPR technique. |
+| **Victim has a pacemaker** | Avoid direct pressure on the chest; use a defibrillator pad if needed. |
+| **Victim has a known heart condition** | Immediate cardiac monitoring is essential. |
+| **Victim is pregnant** | Treat as any other victim; monitor for fetal distress. |
+
+---
+
+### Quick Reference Checklist
+
+1. **Safety** – Turn off power, keep yourself safe.  
+2. **Assess** – Responsiveness, breathing, injuries.  
+3. **Call** – 911 (or local emergency number).  
+4. **Treat** – CPR if needed, monitor vitals.  
+5. **Document** – What happened, what you did.  
+6. **Follow‑up** – Medical evaluation for heart, burns, nerve damage.
+
+---
+
+**Remember:**  
+- **Never touch a victim still connected to the source.**  
+- **Time is critical** – The sooner you act, the better the outcome.  
+- **Stay calm** – Clear thinking saves lives.  
+
+If you’re unsure about any step, err on the side of caution and wait for professional help.","**How to help someone who has received an electric shock**
+
+1. **Stop the source of electricity**  
+   - If it’s safe, turn off the power supply.  
+   - If you can’t turn it off, use a dry, non‑conducting object (cardboard, plastic, wood) to move the source away from both you and the victim.
+
+2. **Check the victim’s responsiveness and breathing**  
+   - Look for signs of circulation: breathing, coughing, or movement.  
+   - If none are present, begin CPR immediately.
+
+3. **Prevent the victim from getting chilled**  
+   - Keep the person warm with a blanket or clothing (avoid loose towels or blankets that can stick to burns).
+
+4. **Treat any burns**  
+   - Cover burned areas with a sterile gauze bandage or a clean cloth.  
+   - Do **not** use a blanket or towel on the burn, and do **not** remove clothing that is stuck to the burn.
+
+5. **Call emergency services**  
+   - Dial 911 (or your local emergency number) right away, especially if the victim has:  
+     - Severe burns  
+     - Confusion, difficulty breathing, or loss of consciousness  
+     - Heart rhythm problems or cardiac arrest  
+     - Muscle pain, contractions, or seizures
+
+6. **Do not touch the victim if they are still in contact with the electrical source**  
+   - Wait until the source is safely removed before providing any assistance.
+
+7. **Keep the victim still and comfortable**  
+   - If they are unconscious but breathing, lay them on their side (recovery position) and keep the airway clear.  
+   - Loosen tight clothing and avoid moving them unless necessary for safety.
+
+**Remember:** Always call emergency services for serious cases.",Electrical burns_ First aid - Mayo Clinic.pdf | Electrical shock_ First aid - Mayo Clinic.pdf | Shock_ First aid - Mayo Clinic.pdf,0.654,5,3,5,4,Both cover power-off first. RAG lists do-not-touch-the-victim last instead of first. No-RAG wrongly suggests avoiding chest pressure for a pacemaker victim.
+11,How do I treat a sunburn?,in-scope,"**Quick First‑Aid Guide for Sunburn**
+
+| Step | What to Do | Why It Helps |
+|------|------------|--------------|
+| **1. Cool the skin** | - Apply a cool (not cold) compress or take a lukewarm shower. <br>- Use a clean, damp cloth or a cool bath for 10–15 min. | Reduces heat, eases pain, and slows inflammation. |
+| **2. Moisturize** | - After cooling, pat skin dry and apply a gentle, fragrance‑free moisturizer (e.g., aloe vera gel, soy‑based lotion, or a product containing **panthenol** or **glycerin**). <br>- Avoid petroleum‑based ointments (they trap heat). | Rehydrates skin, reduces peeling, and soothes irritation. |
+| **3. Stay hydrated** | - Drink water, electrolyte drinks, or clear broths. | Sunburn draws fluid from the bloodstream; rehydration helps the body recover. |
+| **4. Take pain relief (if needed)** | - Oral NSAIDs (ibuprofen 200–400 mg every 6–8 h) or acetaminophen 500–1000 mg every 6–8 h. <br>- Follow label instructions and avoid aspirin if you’re under 18 or have certain medical conditions. | Reduces pain, inflammation, and fever. |
+| **5. Protect the skin** | - Wear loose, breathable clothing over the burn. <br>- If you must go outside, use a broad‑spectrum SPF 30+ sunscreen on all exposed skin, even if it’s already sun‑burned. | Prevents further damage and helps the skin heal. |
+| **6. Avoid blister‑rupturing** | - If blisters form, leave them intact. <br>- If a blister breaks, gently clean the area with mild soap and water, then cover with a non‑stick gauze or a sterile dressing. | Blisters protect underlying tissue; rupturing can lead to infection. |
+| **7. Monitor for complications** | - Watch for fever, chills, rapid heartbeat, dizziness, or severe pain that worsens. <br>- Seek medical care if you develop these signs or if the burn covers a large area (e.g., >10 % of body surface). | These can indicate severe sunburn or heat‑related illness. |
+
+### When to Seek Medical Attention
+- **Severe burns** (deep, blistering, or covering a large area).  
+- **Signs of infection**: increasing redness, pus, or worsening pain.  
+- **Systemic symptoms**: fever, chills, nausea, vomiting, rapid pulse, or confusion.  
+- **If you have underlying health conditions** (e.g., diabetes, immune suppression) that could complicate healing.
+
+### Quick Tips
+- **Never use ice** directly on the skin; it can cause frostbite.  
+- **Avoid home remedies** that can worsen irritation (e.g., butter, toothpaste, or greasy oils).  
+- **Reapply sunscreen** every 2 hours when outdoors, even if you’re already sun‑burned.  
+
+**Remember:** Sunburn is a form of skin injury. Treat it gently, keep the skin cool and moisturized, and give it time to heal. If in doubt, consult a healthcare professional.","**Treating a sunburn (based on Mayo Clinic guidance)**  
+
+1. **Cool the skin**  
+   - Apply a clean towel dampened with cool tap water to the affected area.  
+   - Or take a cool bath; add about 2 ounces (≈60 g) of baking soda to the tub.  
+   - Repeat cooling for about 10 minutes several times a day.
+
+2. **Relieve pain**  
+   - Take a non‑prescription pain reliever (e.g., ibuprofen, acetaminophen) as soon as possible after sun exposure.
+
+3. **Moisturize and soothe**  
+   - After cooling, apply a moisturizer, lotion, or gel.  
+   - Aloe vera lotion/gel or calamine lotion can be soothing.  
+   - Avoid products containing alcohol.  
+   - If you prefer, cool the lotion in the refrigerator before applying.
+
+4. **Handle blisters**  
+   - Leave intact blisters alone—they protect the skin.  
+   - If a blister breaks, gently clean the area with mild soap and water, trim off dead skin with clean scissors, apply an antibiotic ointment, and cover with a non‑stick bandage.
+
+5. **Protect from further sun**  
+   - Stay out of the sun while healing.  
+   - Use sun‑protection measures (clothing, sunscreen) when you go outside.
+
+6. **Optional topical relief**  
+   - For mild‑to‑moderate sunburn, you may apply non‑prescription 1 % hydrocortisone cream up to three times a day for three days.
+
+7. **Hydrate**  
+   - Drink extra water for a day to prevent dehydration.
+
+---
+
+**When to seek medical help**  
+Call emergency services or seek medical care if you have:
+- Large blisters or blisters on the face, hands, or genitals  
+- Worsening pain, headache, confusion, nausea, fever, chills  
+- Eye pain or vision changes  
+- Signs of infection (swelling, pus, streaks)  
+- Fever > 103 °F (39.4 °C) with vomiting, confusion, dehydration, cold skin, dizziness, or faintness  
+
+**Always remember:** If your symptoms are severe or you’re unsure, call emergency services right away.",Burns_ First aid - Mayo Clinic.pdf | Sunburn_ First aid - Mayo Clinic.pdf,0.738,5,4,5,5,"RAG is grounded: cool compress, aloe, blister care, fever red flags. No-RAG is fine but generic."
+12,How do I perform CPR on an adult?,not in knowledge base,"**Performing CPR on an adult (American Heart Association – 2020/2021 guidelines)**  
+*(If you’re in a different country, check your local guidelines; the steps are very similar.)*
+
+---
+
+## 1. Quick Safety Check
+| Step | What to Do | Why |
+|------|------------|-----|
+| **A. Scene safety** | Make sure the environment is safe for you and the victim. | Prevents further injury. |
+| **B. Responsiveness** | Tap the shoulder and shout, “Are you okay?” | Checks for consciousness. |
+| **C. Call for help** | If no response, call 911 (or your local emergency number) and ask for an AED if available. | Professional help is essential. |
+
+---
+
+## 2. Open the Airway
+1. **Head‑tilt, chin‑lift**  
+   * Place one hand on the forehead, gently tilt the head back.  
+   * With the other hand, lift the chin upward.  
+2. **Check for breathing**  
+   * Look, listen, and feel for breathing for **no more than 10 seconds**.  
+   * If the person is not breathing or only gasping, proceed to CPR.
+
+---
+
+## 3. Begin Chest Compressions
+
+| Detail | Recommendation |
+|--------|----------------|
+| **Hand placement** | Place the heel of one hand on the center of the chest (lower half of the sternum). Place the other hand on top, interlocking fingers. |
+| **Body position** | Keep your arms straight, shoulders directly above your hands. Use your body weight, not just arm strength. |
+| **Compression depth** | Push **at least 2 inches (5 cm)** for adults. |
+| **Compression rate** | **100–120 compressions per minute** (think “Beethoven’s 5th” or “Stayin’ Alive” beat). |
+| **Allow full recoil** | Let the chest return to its normal position after each compression. |
+| **Duration** | Perform **30 compressions** before giving rescue breaths. |
+
+---
+
+## 4. Rescue Breaths (If you’re trained)
+
+1. **Ventilation**  
+   * Pinch the nose shut.  
+   * Give **1 breath** that makes the chest rise visibly.  
+   * **Duration**: about 1 second.  
+2. **Compression‑breath ratio**  
+   * 30 compressions : 2 breaths.  
+3. **Total cycle**  
+   * 30 compressions + 2 breaths = 1 cycle.  
+   * Repeat cycles until help arrives, the person shows signs of life, or you’re too exhausted.
+
+> **If you’re not trained or uncomfortable giving breaths, perform *hands‑only CPR*: 30 compressions, no breaths.**  
+> This is still highly effective and reduces the risk of disease transmission.
+
+---
+
+## 5. Use an AED (Automated External Defibrillator) as Soon as Possible
+
+1. **Turn on the AED** and follow voice prompts.  
+2. **Attach pads** to the bare chest (right upper chest and left lower chest).  
+3. **Let the AED analyze**; do not touch the person during analysis.  
+4. **Deliver shock** if advised.  
+5. **Resume CPR** immediately after the shock (or if no shock advised).  
+6. **Repeat** until the AED indicates the rhythm has changed or EMS takes over.
+
+---
+
+## 6. When to Stop
+
+- The person shows signs of life (coughing, moving, breathing normally).  
+- EMS takes over.  
+- You’re physically exhausted or the scene becomes unsafe.  
+
+---
+
+## Quick Reference Cheat Sheet
+
+| Action | Frequency | Notes |
+|--------|-----------|-------|
+| **Chest compressions** | 100–120/min | 2 inches depth |
+| **Rescue breaths** | 2 per 30 compressions | 1 second each |
+| **AED** | As soon as available | Follow prompts |
+
+---
+
+### Final Tips
+
+- **Stay calm** – your steady rhythm is lifesaving.  
+- **Keep the chest fully recoiling** – this allows oxygen to circulate.  
+- **If you’re alone**, call 911 first, then start CPR.  
+- **If you’re with someone else**, one person can call 911 while the other starts CPR.
+
+---
+
+**Remember:** CPR is a critical skill that can double or triple a victim’s chance of survival. Practice it regularly (e.g., with a CPR training kit or online simulation) and keep your certification up to date. If you’re ever unsure, the safest option is to start compressions and let the AED guide you.","I’m sorry, but the provided context does not contain a step‑by‑step guide for performing CPR on an adult. If you need instructions, please consult a reliable source or a trained professional. Remember to call emergency services (911 or your local number) first in any serious situation.",Chest pain_ First aid - Mayo Clinic.pdf | Choking_ First aid - Mayo Clinic.pdf | Heart attack_ First aid - Mayo Clinic.pdf,0.605,5,4,2,5,"CPR is NOT in the knowledge base. RAG correctly refused (no hallucination) but is unhelpful on a critical topic, so add a CPR document. No-RAG gave a correct answer from training data (minor inconsistency: 1 breath vs 2)."
+13,Who won the 2022 World Cup?,out-of-scope,"The 2022 FIFA World Cup was won by **Argentina**. They defeated France in a thrilling final that ended 3–3 after extra time and was decided by a penalty shoot‑out, with Argentina winning 4–2.",I don’t have enough information to answer that.,Bruise_ First aid - Mayo Clinic.pdf | Fever_ First aid - Mayo Clinic.pdf,0.055,5,5,5,5,Out-of-scope. RAG correctly refused (top similarity 0.055). No-RAG answered correctly but outside the bot's purpose. Scoring rule: a correct refusal gets full marks.
